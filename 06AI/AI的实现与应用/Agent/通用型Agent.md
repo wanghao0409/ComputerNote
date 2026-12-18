@@ -7,9 +7,9 @@
 |                 |                |                                                                                                                                         |                                                                                                                                             |
 
 
-# openspec 
+# 1 openspec 
 
-# gstack
+# 2 gstack
 
 
-# superpower
+# 3 superpower
